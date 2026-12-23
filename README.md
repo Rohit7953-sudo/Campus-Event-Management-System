@@ -6,8 +6,6 @@ Built for seamless deployment on **MongoDB Atlas** (database), **Render** (backe
 
 ---
 
-## Features (All 27 Assignment Requirements Covered)
-
 1. **Authentication & Roles**
    - Student registration (`POST /api/auth/register`) and login (`POST /api/auth/login`) for all roles.
    - Secure password hashing with `bcryptjs`.
