@@ -100,20 +100,9 @@ Campus Event/
    npm run install:all
    ```
 
-3. **Seed Demo Accounts & Sample Events**
-   ```bash
-   npm run seed
-   ```
-   Seeded demo accounts:
-   | Role | Email | Password |
-   | --- | --- | --- |
-   | Admin | `admin@campus.edu` | `Admin@123` |
-   | Organizer (Tech/AI/Hackathon) | `organizer@campus.edu` | `Organizer@123` |
-   | Organizer (Cultural/Seminar) | `cultural@campus.edu` | `Organizer@123` |
-   | Student | `student@campus.edu` | `Student@123` |
-   | Student | `priya@campus.edu` | `Student@123` |
 
-4. **Run Backend & Frontend**
+
+3. **Run Backend & Frontend**
    ```bash
    # Terminal 1
    npm run dev:backend
@@ -123,7 +112,7 @@ Campus Event/
    ```
    Open `http://localhost:5173`.
 
-5. **Run Backend Unit Tests**
+4. **Run Backend Unit Tests**
    ```bash
    npm run test:backend
    ```
